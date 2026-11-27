@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25098" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25073"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Profile-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="ProfileCard" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Scr-vw-001">
+                                <rect key="frame" x="0.0" y="59" width="393" height="759"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Cnt-vw-004" userLabel="Content View">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="591"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="avatar" translatesAutoresizingMaskIntoConstraints="NO" id="Avt-iv-005" userLabel="Avatar">
+                                                <rect key="frame" x="148.66666666666666" y="24" width="96" height="96"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="96" id="Avt-cw-101"/>
+                                                    <constraint firstAttribute="height" constant="96" id="Avt-ch-102"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="48"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" verticalCompressionResistancePriority="1000" text="Maximilian Alexander von Habsburg" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Nam-lb-006" userLabel="Name">
+                                                <rect key="frame" x="16" y="136" width="361" height="57.333333333333343"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="24"/>
+                                                <color key="textColor" systemColor="labelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" text="@max.habsburg · Almaty" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Hnd-lb-007" userLabel="Handle">
+                                                <rect key="frame" x="16" y="197.33333333333334" width="361" height="18"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Sts-vw-008" userLabel="Stats">
+                                                <rect key="frame" x="16" y="235.33333333333334" width="361" height="70"/>
+                                                <subviews>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Col-vw-009" userLabel="Posts Column">
+                                                        <rect key="frame" x="0.0" y="0.0" width="119.66666666666667" height="70"/>
+                                                        <subviews>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="248" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Val-lb-010" userLabel="Posts Value">
+                                                                <rect key="frame" x="4" y="14" width="111.66666666666667" height="24"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                                <color key="textColor" systemColor="labelColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Posts" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Cap-lb-011" userLabel="Posts Caption">
+                                                                <rect key="frame" x="4" y="40" width="111.66666666666667" height="16"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                        <constraints>
+                                                            <constraint firstItem="Val-lb-010" firstAttribute="top" secondItem="Col-vw-009" secondAttribute="top" constant="14" id="C1a-vt-201"/>
+                                                            <constraint firstItem="Val-lb-010" firstAttribute="leading" secondItem="Col-vw-009" secondAttribute="leading" constant="4" id="C1a-vl-202"/>
+                                                            <constraint firstAttribute="trailing" secondItem="Val-lb-010" secondAttribute="trailing" constant="4" id="C1a-vr-203"/>
+                                                            <constraint firstItem="Cap-lb-011" firstAttribute="top" secondItem="Val-lb-010" secondAttribute="bottom" constant="2" id="C1a-ct-204"/>
+                                                            <constraint firstItem="Cap-lb-011" firstAttribute="leading" secondItem="Col-vw-009" secondAttribute="leading" constant="4" id="C1a-cl-205"/>
+                                                            <constraint firstAttribute="trailing" secondItem="Cap-lb-011" secondAttribute="trailing" constant="4" id="C1a-cr-206"/>
+                                                            <constraint firstAttribute="bottom" secondItem="Cap-lb-011" secondAttribute="bottom" constant="14" id="C1a-cb-207"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Div-vw-012" userLabel="Divider 1">
+                                                        <rect key="frame" x="119.66666666666667" y="16" width="1" height="38"/>
+                                                        <color key="backgroundColor" systemColor="separatorColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" constant="1" id="D1w-cw-208"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Col-vw-013" userLabel="Followers Column">
+                                                        <rect key="frame" x="120.66666666666667" y="0.0" width="119.66666666666667" height="70"/>
+                                                        <subviews>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="12K" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Val-lb-014" userLabel="Followers Value">
+                                                                <rect key="frame" x="4" y="14" width="111.66666666666667" height="24"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                                <color key="textColor" systemColor="labelColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Followers" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Cap-lb-015" userLabel="Followers Caption">
+                                                                <rect key="frame" x="4" y="40" width="111.66666666666667" height="16"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                        <constraints>
+                                                            <constraint firstItem="Val-lb-014" firstAttribute="top" secondItem="Col-vw-013" secondAttribute="top" constant="14" id="C2a-vt-211"/>
+                                                            <constraint firstItem="Val-lb-014" firstAttribute="leading" secondItem="Col-vw-013" secondAttribute="leading" constant="4" id="C2a-vl-212"/>
+                                                            <constraint firstAttribute="trailing" secondItem="Val-lb-014" secondAttribute="trailing" constant="4" id="C2a-vr-213"/>
+                                                            <constraint firstItem="Cap-lb-015" firstAttribute="top" secondItem="Val-lb-014" secondAttribute="bottom" constant="2" id="C2a-ct-214"/>
+                                                            <constraint firstItem="Cap-lb-015" firstAttribute="leading" secondItem="Col-vw-013" secondAttribute="leading" constant="4" id="C2a-cl-215"/>
+                                                            <constraint firstAttribute="trailing" secondItem="Cap-lb-015" secondAttribute="trailing" constant="4" id="C2a-cr-216"/>
+                                                            <constraint firstAttribute="bottom" secondItem="Cap-lb-015" secondAttribute="bottom" constant="14" id="C2a-cb-217"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Div-vw-016" userLabel="Divider 2">
+                                                        <rect key="frame" x="240.33333333333334" y="16" width="1" height="38"/>
+                                                        <color key="backgroundColor" systemColor="separatorColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" constant="1" id="D2w-cw-218"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Col-vw-017" userLabel="Following Column">
+                                                        <rect key="frame" x="241.33333333333334" y="0.0" width="119.66666666666667" height="70"/>
+                                                        <subviews>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="312" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Val-lb-018" userLabel="Following Value">
+                                                                <rect key="frame" x="4" y="14" width="111.66666666666667" height="24"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                                <color key="textColor" systemColor="labelColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Following" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Cap-lb-019" userLabel="Following Caption">
+                                                                <rect key="frame" x="4" y="40" width="111.66666666666667" height="16"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                        <constraints>
+                                                            <constraint firstItem="Val-lb-018" firstAttribute="top" secondItem="Col-vw-017" secondAttribute="top" constant="14" id="C3a-vt-221"/>
+                                                            <constraint firstItem="Val-lb-018" firstAttribute="leading" secondItem="Col-vw-017" secondAttribute="leading" constant="4" id="C3a-vl-222"/>
+                                                            <constraint firstAttribute="trailing" secondItem="Val-lb-018" secondAttribute="trailing" constant="4" id="C3a-vr-223"/>
+                                                            <constraint firstItem="Cap-lb-019" firstAttribute="top" secondItem="Val-lb-018" secondAttribute="bottom" constant="2" id="C3a-ct-224"/>
+                                                            <constraint firstItem="Cap-lb-019" firstAttribute="leading" secondItem="Col-vw-017" secondAttribute="leading" constant="4" id="C3a-cl-225"/>
+                                                            <constraint firstAttribute="trailing" secondItem="Cap-lb-019" secondAttribute="trailing" constant="4" id="C3a-cr-226"/>
+                                                            <constraint firstAttribute="bottom" secondItem="Cap-lb-019" secondAttribute="bottom" constant="14" id="C3a-cb-227"/>
+                                                        </constraints>
+                                                    </view>
+                                                </subviews>
+                                                <color key="backgroundColor" systemColor="secondarySystemBackgroundColor"/>
+                                                <constraints>
+                                                    <constraint firstItem="Col-vw-009" firstAttribute="leading" secondItem="Sts-vw-008" secondAttribute="leading" id="Sts-c1-301"/>
+                                                    <constraint firstItem="Col-vw-009" firstAttribute="top" secondItem="Sts-vw-008" secondAttribute="top" id="Sts-c1-302"/>
+                                                    <constraint firstAttribute="bottom" secondItem="Col-vw-009" secondAttribute="bottom" id="Sts-c1-303"/>
+                                                    <constraint firstItem="Div-vw-012" firstAttribute="leading" secondItem="Col-vw-009" secondAttribute="trailing" id="Sts-d1-304"/>
+                                                    <constraint firstItem="Div-vw-012" firstAttribute="top" secondItem="Sts-vw-008" secondAttribute="top" constant="16" id="Sts-d1-305"/>
+                                                    <constraint firstAttribute="bottom" secondItem="Div-vw-012" secondAttribute="bottom" constant="16" id="Sts-d1-306"/>
+                                                    <constraint firstItem="Col-vw-013" firstAttribute="leading" secondItem="Div-vw-012" secondAttribute="trailing" id="Sts-c2-307"/>
+                                                    <constraint firstItem="Col-vw-013" firstAttribute="top" secondItem="Sts-vw-008" secondAttribute="top" id="Sts-c2-308"/>
+                                                    <constraint firstAttribute="bottom" secondItem="Col-vw-013" secondAttribute="bottom" id="Sts-c2-309"/>
+                                                    <constraint firstItem="Col-vw-013" firstAttribute="width" secondItem="Col-vw-009" secondAttribute="width" id="Sts-ew-310"/>
+                                                    <constraint firstItem="Div-vw-016" firstAttribute="leading" secondItem="Col-vw-013" secondAttribute="trailing" id="Sts-d2-311"/>
+                                                    <constraint firstItem="Div-vw-016" firstAttribute="top" secondItem="Sts-vw-008" secondAttribute="top" constant="16" id="Sts-d2-312"/>
+                                                    <constraint firstAttribute="bottom" secondItem="Div-vw-016" secondAttribute="bottom" constant="16" id="Sts-d2-313"/>
+                                                    <constraint firstItem="Col-vw-017" firstAttribute="leading" secondItem="Div-vw-016" secondAttribute="trailing" id="Sts-c3-314"/>
+                                                    <constraint firstItem="Col-vw-017" firstAttribute="top" secondItem="Sts-vw-008" secondAttribute="top" id="Sts-c3-315"/>
+                                                    <constraint firstAttribute="bottom" secondItem="Col-vw-017" secondAttribute="bottom" id="Sts-c3-316"/>
+                                                    <constraint firstItem="Col-vw-017" firstAttribute="width" secondItem="Col-vw-009" secondAttribute="width" id="Sts-ew-317"/>
+                                                    <constraint firstAttribute="trailing" secondItem="Col-vw-017" secondAttribute="trailing" id="Sts-c3-318"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="16"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </view>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Flw-bt-020" userLabel="Follow Button">
+                                                <rect key="frame" x="16" y="325.33333333333331" width="174.66666666666666" height="48"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="48" id="Flw-ch-401"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" image="person.badge.plus" catalog="system" title="Follow" imagePadding="8"/>
+                                                <connections>
+                                                    <action selector="followButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Flw-ac-402"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Msg-bt-021" userLabel="Message Button">
+                                                <rect key="frame" x="202.66666666666666" y="325.33333333333331" width="174.33333333333334" height="48"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="48" id="Msg-ch-403"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="gray" image="message" catalog="system" title="Message" imagePadding="8"/>
+                                                <connections>
+                                                    <action selector="messageButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Msg-ac-404"/>
+                                                </connections>
+                                            </button>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" text="About" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Abt-lb-022" userLabel="About Title">
+                                                <rect key="frame" x="16" y="397.33333333333331" width="361" height="21.666666666666686"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="18"/>
+                                                <color key="textColor" systemColor="labelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalCompressionResistancePriority="1000" text="About text" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Abt-lb-023" userLabel="About">
+                                                <rect key="frame" x="16" y="427" width="361" height="140"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstItem="Avt-iv-005" firstAttribute="top" secondItem="Cnt-vw-004" secondAttribute="top" constant="24" id="Cnt-av-501"/>
+                                            <constraint firstItem="Avt-iv-005" firstAttribute="centerX" secondItem="Cnt-vw-004" secondAttribute="centerX" id="Cnt-av-502"/>
+                                            <constraint firstItem="Nam-lb-006" firstAttribute="top" secondItem="Avt-iv-005" secondAttribute="bottom" constant="16" id="Cnt-nm-503"/>
+                                            <constraint firstItem="Nam-lb-006" firstAttribute="leading" secondItem="Cnt-vw-004" secondAttribute="leading" constant="16" id="Cnt-nm-504"/>
+                                            <constraint firstAttribute="trailing" secondItem="Nam-lb-006" secondAttribute="trailing" constant="16" id="Cnt-nm-505"/>
+                                            <constraint firstItem="Hnd-lb-007" firstAttribute="top" secondItem="Nam-lb-006" secondAttribute="bottom" constant="4" id="Cnt-hd-506"/>
+                                            <constraint firstItem="Hnd-lb-007" firstAttribute="leading" secondItem="Cnt-vw-004" secondAttribute="leading" constant="16" id="Cnt-hd-507"/>
+                                            <constraint firstAttribute="trailing" secondItem="Hnd-lb-007" secondAttribute="trailing" constant="16" id="Cnt-hd-508"/>
+                                            <constraint firstItem="Sts-vw-008" firstAttribute="top" secondItem="Hnd-lb-007" secondAttribute="bottom" constant="20" id="Cnt-st-509"/>
+                                            <constraint firstItem="Sts-vw-008" firstAttribute="leading" secondItem="Cnt-vw-004" secondAttribute="leading" constant="16" id="Cnt-st-510"/>
+                                            <constraint firstAttribute="trailing" secondItem="Sts-vw-008" secondAttribute="trailing" constant="16" id="Cnt-st-511"/>
+                                            <constraint firstItem="Flw-bt-020" firstAttribute="top" secondItem="Sts-vw-008" secondAttribute="bottom" constant="20" id="Cnt-fl-512"/>
+                                            <constraint firstItem="Flw-bt-020" firstAttribute="leading" secondItem="Cnt-vw-004" secondAttribute="leading" constant="16" id="Cnt-fl-513"/>
+                                            <constraint firstItem="Msg-bt-021" firstAttribute="leading" secondItem="Flw-bt-020" secondAttribute="trailing" constant="12" id="Cnt-ms-514"/>
+                                            <constraint firstAttribute="trailing" secondItem="Msg-bt-021" secondAttribute="trailing" constant="16" id="Cnt-ms-515"/>
+                                            <constraint firstItem="Msg-bt-021" firstAttribute="top" secondItem="Flw-bt-020" secondAttribute="top" id="Cnt-ms-516"/>
+                                            <constraint firstItem="Msg-bt-021" firstAttribute="width" secondItem="Flw-bt-020" secondAttribute="width" id="Cnt-ew-517"/>
+                                            <constraint firstItem="Abt-lb-022" firstAttribute="top" secondItem="Flw-bt-020" secondAttribute="bottom" constant="24" id="Cnt-at-518"/>
+                                            <constraint firstItem="Abt-lb-022" firstAttribute="leading" secondItem="Cnt-vw-004" secondAttribute="leading" constant="16" id="Cnt-at-519"/>
+                                            <constraint firstAttribute="trailing" secondItem="Abt-lb-022" secondAttribute="trailing" constant="16" id="Cnt-at-520"/>
+                                            <constraint firstItem="Abt-lb-023" firstAttribute="top" secondItem="Abt-lb-022" secondAttribute="bottom" constant="8" id="Cnt-ab-521"/>
+                                            <constraint firstItem="Abt-lb-023" firstAttribute="leading" secondItem="Cnt-vw-004" secondAttribute="leading" constant="16" id="Cnt-ab-522"/>
+                                            <constraint firstAttribute="trailing" secondItem="Abt-lb-023" secondAttribute="trailing" constant="16" id="Cnt-ab-523"/>
+                                            <constraint firstAttribute="bottom" secondItem="Abt-lb-023" secondAttribute="bottom" constant="24" id="Cnt-ab-524"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="Cnt-vw-004" firstAttribute="top" secondItem="Scr-cg-002" secondAttribute="top" id="Scr-ct-601"/>
+                                    <constraint firstItem="Cnt-vw-004" firstAttribute="leading" secondItem="Scr-cg-002" secondAttribute="leading" id="Scr-cl-602"/>
+                                    <constraint firstItem="Cnt-vw-004" firstAttribute="trailing" secondItem="Scr-cg-002" secondAttribute="trailing" id="Scr-cr-603"/>
+                                    <constraint firstItem="Cnt-vw-004" firstAttribute="bottom" secondItem="Scr-cg-002" secondAttribute="bottom" id="Scr-cb-604"/>
+                                    <constraint firstItem="Cnt-vw-004" firstAttribute="width" secondItem="Scr-fg-003" secondAttribute="width" id="Scr-cw-605"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="Scr-cg-002"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="Scr-fg-003"/>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Scr-vw-001" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="Vw0-st-701"/>
+                            <constraint firstItem="Scr-vw-001" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="Vw0-sl-702"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Scr-vw-001" secondAttribute="trailing" id="Vw0-sr-703"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="Scr-vw-001" secondAttribute="bottom" id="Vw0-sb-704"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="aboutLabel" destination="Abt-lb-023" id="Out-ab-801"/>
+                        <outlet property="avatarImageView" destination="Avt-iv-005" id="Out-av-802"/>
+                        <outlet property="followButton" destination="Flw-bt-020" id="Out-fb-803"/>
+                        <outlet property="followersValueLabel" destination="Val-lb-014" id="Out-fv-804"/>
+                        <outlet property="followingValueLabel" destination="Val-lb-018" id="Out-gv-805"/>
+                        <outlet property="handleLabel" destination="Hnd-lb-007" id="Out-hd-806"/>
+                        <outlet property="nameLabel" destination="Nam-lb-006" id="Out-nm-807"/>
+                        <outlet property="postsValueLabel" destination="Val-lb-010" id="Out-pv-808"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="132" y="-34"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="avatar" width="300" height="300"/>
+        <image name="message" catalog="system" width="128" height="113"/>
+        <image name="person.badge.plus" catalog="system" width="128" height="124"/>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="secondarySystemBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="separatorColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.28999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

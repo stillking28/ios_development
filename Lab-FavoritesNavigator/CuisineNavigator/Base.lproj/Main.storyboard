@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25098" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Nav-nc-001">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25073"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="Nav-sc-000">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="Nav-nc-001" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="Nav-nb-002">
+                        <rect key="frame" x="0.0" y="59" width="393" height="96"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="Lst-vc-010" kind="relationship" relationship="rootViewController" id="Nav-rt-003"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Nav-fr-004" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-700" y="-34"/>
+        </scene>
+        <!--Kazakh Cuisine-->
+        <scene sceneID="Lst-sc-000">
+            <objects>
+                <viewController id="Lst-vc-010" customClass="ListViewController" customModule="CuisineNavigator" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Lst-vw-012">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="76" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="Lst-tv-013">
+                                <rect key="frame" x="0.0" y="155" width="393" height="663"/>
+                                <color key="backgroundColor" name="AppBackground"/>
+                                <inset key="separatorInset" minX="86" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="default" accessoryType="disclosureIndicator" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="DishCell" rowHeight="76" id="Dsh-cl-014" customClass="DishCell" customModule="CuisineNavigator" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="76"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="Dsh-cl-014" id="Dsh-cv-015">
+                                            <rect key="frame" x="0.0" y="0.0" width="362.66666666666669" height="76"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="beshbarmak" translatesAutoresizingMaskIntoConstraints="NO" id="Dsh-iv-016" userLabel="Dish Image">
+                                                    <rect key="frame" x="16" y="10" width="56" height="56"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" constant="56" id="Dsh-cw-101"/>
+                                                        <constraint firstAttribute="height" constant="56" id="Dsh-ch-102"/>
+                                                    </constraints>
+                                                    <userDefinedRuntimeAttributes>
+                                                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                            <integer key="value" value="12"/>
+                                                        </userDefinedRuntimeAttribute>
+                                                    </userDefinedRuntimeAttributes>
+                                                </imageView>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Beshbarmak" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dsh-lb-017" userLabel="Title">
+                                                    <rect key="frame" x="86" y="27.666666666666668" width="268.66666666666669" height="20.666666666666668"/>
+                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                                                    <color key="textColor" systemColor="labelColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <color key="backgroundColor" name="AppBackground"/>
+                                            <constraints>
+                                                <constraint firstItem="Dsh-iv-016" firstAttribute="leading" secondItem="Dsh-cv-015" secondAttribute="leading" constant="16" id="Dsh-il-201"/>
+                                                <constraint firstItem="Dsh-iv-016" firstAttribute="top" secondItem="Dsh-cv-015" secondAttribute="top" constant="10" id="Dsh-it-202"/>
+                                                <constraint firstAttribute="bottom" secondItem="Dsh-iv-016" secondAttribute="bottom" constant="10" priority="999" id="Dsh-ib-203"/>
+                                                <constraint firstItem="Dsh-lb-017" firstAttribute="leading" secondItem="Dsh-iv-016" secondAttribute="trailing" constant="14" id="Dsh-tl-204"/>
+                                                <constraint firstAttribute="trailing" secondItem="Dsh-lb-017" secondAttribute="trailing" constant="8" id="Dsh-tr-205"/>
+                                                <constraint firstItem="Dsh-lb-017" firstAttribute="centerY" secondItem="Dsh-iv-016" secondAttribute="centerY" id="Dsh-tc-206"/>
+                                                <constraint firstItem="Dsh-lb-017" firstAttribute="top" relation="greaterThanOrEqual" secondItem="Dsh-cv-015" secondAttribute="top" constant="10" id="Dsh-tt-207"/>
+                                                <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="Dsh-lb-017" secondAttribute="bottom" constant="10" id="Dsh-tb-208"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <color key="backgroundColor" name="AppBackground"/>
+                                        <connections>
+                                            <outlet property="dishImageView" destination="Dsh-iv-016" id="Dsh-oi-301"/>
+                                            <outlet property="titleLabel" destination="Dsh-lb-017" id="Dsh-ot-302"/>
+                                            <segue destination="Dtl-vc-020" kind="show" identifier="showDetail" id="Seg-sh-030"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Lst-sa-018"/>
+                        <color key="backgroundColor" name="AppBackground"/>
+                        <constraints>
+                            <constraint firstItem="Lst-tv-013" firstAttribute="top" secondItem="Lst-sa-018" secondAttribute="top" id="Lst-ct-401"/>
+                            <constraint firstItem="Lst-tv-013" firstAttribute="leading" secondItem="Lst-sa-018" secondAttribute="leading" id="Lst-cl-402"/>
+                            <constraint firstItem="Lst-sa-018" firstAttribute="trailing" secondItem="Lst-tv-013" secondAttribute="trailing" id="Lst-cr-403"/>
+                            <constraint firstItem="Lst-sa-018" firstAttribute="bottom" secondItem="Lst-tv-013" secondAttribute="bottom" id="Lst-cb-404"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Kazakh Cuisine" largeTitleDisplayMode="always" id="Lst-ni-011"/>
+                    <connections>
+                        <outlet property="tableView" destination="Lst-tv-013" id="Lst-ot-405"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Lst-fr-019" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="132" y="-34"/>
+        </scene>
+        <!--Detail-->
+        <scene sceneID="Dtl-sc-000">
+            <objects>
+                <viewController id="Dtl-vc-020" customClass="DetailViewController" customModule="CuisineNavigator" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Dtl-vw-021">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Dtl-sv-022">
+                                <rect key="frame" x="0.0" y="103" width="393" height="715"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="leading" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="Dtl-st-023" userLabel="Content Stack">
+                                        <rect key="frame" x="20" y="16" width="353" height="560"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="beshbarmak" translatesAutoresizingMaskIntoConstraints="NO" id="Dtl-iv-024" userLabel="Large Image">
+                                                <rect key="frame" x="0.0" y="0.0" width="353" height="264.66666666666669"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" secondItem="Dtl-iv-024" secondAttribute="height" multiplier="4:3" id="Dtl-ar-101"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="20"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Beshbarmak" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dtl-lb-025" userLabel="Title">
+                                                <rect key="frame" x="0.0" y="276.66666666666669" width="168" height="36"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
+                                                <color key="textColor" systemColor="labelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Main course · Boiled meat &amp; noodles" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dtl-lb-026" userLabel="Subtitle">
+                                                <rect key="frame" x="0.0" y="324.66666666666669" width="290" height="20.333333333333314"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="Dtl-rs-027" userLabel="Rating Stack">
+                                                <rect key="frame" x="0.0" y="357" width="170" height="20"/>
+                                                <subviews>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" tag="1" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Ds1-iv-031">
+                                                        <rect key="frame" x="0.0" y="1" width="20" height="18"/>
+                                                        <color key="tintColor" systemColor="systemOrangeColor"/>
+                                                        <preferredSymbolConfiguration key="preferredSymbolConfiguration" configurationType="pointSize" pointSize="18"/>
+                                                    </imageView>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" tag="2" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Ds2-iv-032">
+                                                        <rect key="frame" x="24" y="1" width="20" height="18"/>
+                                                        <color key="tintColor" systemColor="systemOrangeColor"/>
+                                                        <preferredSymbolConfiguration key="preferredSymbolConfiguration" configurationType="pointSize" pointSize="18"/>
+                                                    </imageView>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" tag="3" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Ds3-iv-033">
+                                                        <rect key="frame" x="48" y="1" width="20" height="18"/>
+                                                        <color key="tintColor" systemColor="systemOrangeColor"/>
+                                                        <preferredSymbolConfiguration key="preferredSymbolConfiguration" configurationType="pointSize" pointSize="18"/>
+                                                    </imageView>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" tag="4" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Ds4-iv-034">
+                                                        <rect key="frame" x="72" y="1" width="20" height="18"/>
+                                                        <color key="tintColor" systemColor="systemOrangeColor"/>
+                                                        <preferredSymbolConfiguration key="preferredSymbolConfiguration" configurationType="pointSize" pointSize="18"/>
+                                                    </imageView>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" tag="5" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="star" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Ds5-iv-035">
+                                                        <rect key="frame" x="96" y="1" width="20" height="18"/>
+                                                        <color key="tintColor" systemColor="systemOrangeColor"/>
+                                                        <preferredSymbolConfiguration key="preferredSymbolConfiguration" configurationType="pointSize" pointSize="18"/>
+                                                    </imageView>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="4.0 / 5" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dtl-lb-036" userLabel="Rating">
+                                                        <rect key="frame" x="120" y="1.6666666666666667" width="50" height="17"/>
+                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="About this dish" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dtl-lb-037" userLabel="About Title">
+                                                <rect key="frame" x="0.0" y="389" width="141" height="24"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                <color key="textColor" name="AccentColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Description" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dtl-lb-038" userLabel="Description">
+                                                <rect key="frame" x="0.0" y="425" width="353" height="135"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <color key="textColor" systemColor="labelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="Dtl-iv-024" firstAttribute="width" secondItem="Dtl-st-023" secondAttribute="width" id="Dtl-iw-102"/>
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="Dtl-st-023" firstAttribute="top" secondItem="Dtl-cg-028" secondAttribute="top" constant="16" id="Dtl-ct-501"/>
+                                    <constraint firstItem="Dtl-st-023" firstAttribute="leading" secondItem="Dtl-cg-028" secondAttribute="leading" constant="20" id="Dtl-cl-502"/>
+                                    <constraint firstItem="Dtl-cg-028" firstAttribute="trailing" secondItem="Dtl-st-023" secondAttribute="trailing" constant="20" id="Dtl-cr-503"/>
+                                    <constraint firstItem="Dtl-cg-028" firstAttribute="bottom" secondItem="Dtl-st-023" secondAttribute="bottom" constant="24" id="Dtl-cb-504"/>
+                                    <constraint firstItem="Dtl-st-023" firstAttribute="width" secondItem="Dtl-fg-029" secondAttribute="width" constant="-40" id="Dtl-cw-505"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="Dtl-cg-028"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="Dtl-fg-029"/>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Dtl-sa-030"/>
+                        <color key="backgroundColor" name="AppBackground"/>
+                        <constraints>
+                            <constraint firstItem="Dtl-sv-022" firstAttribute="top" secondItem="Dtl-sa-030" secondAttribute="top" id="Dtl-st-601"/>
+                            <constraint firstItem="Dtl-sv-022" firstAttribute="leading" secondItem="Dtl-sa-030" secondAttribute="leading" id="Dtl-sl-602"/>
+                            <constraint firstItem="Dtl-sa-030" firstAttribute="trailing" secondItem="Dtl-sv-022" secondAttribute="trailing" id="Dtl-sr-603"/>
+                            <constraint firstItem="Dtl-sa-030" firstAttribute="bottom" secondItem="Dtl-sv-022" secondAttribute="bottom" id="Dtl-sb-604"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Detail" largeTitleDisplayMode="never" id="Dtl-ni-039"/>
+                    <connections>
+                        <outlet property="descriptionLabel" destination="Dtl-lb-038" id="Dtl-od-701"/>
+                        <outlet property="dishImageView" destination="Dtl-iv-024" id="Dtl-oi-702"/>
+                        <outlet property="ratingLabel" destination="Dtl-lb-036" id="Dtl-or-703"/>
+                        <outlet property="subtitleLabel" destination="Dtl-lb-026" id="Dtl-os-704"/>
+                        <outlet property="titleLabel" destination="Dtl-lb-025" id="Dtl-ot-705"/>
+                        <outletCollection property="starImageViews" destination="Ds1-iv-031" collectionClass="NSMutableArray" id="Dtl-c1-706"/>
+                        <outletCollection property="starImageViews" destination="Ds2-iv-032" collectionClass="NSMutableArray" id="Dtl-c2-707"/>
+                        <outletCollection property="starImageViews" destination="Ds3-iv-033" collectionClass="NSMutableArray" id="Dtl-c3-708"/>
+                        <outletCollection property="starImageViews" destination="Ds4-iv-034" collectionClass="NSMutableArray" id="Dtl-c4-709"/>
+                        <outletCollection property="starImageViews" destination="Ds5-iv-035" collectionClass="NSMutableArray" id="Dtl-c5-710"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Dtl-fr-040" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="960" y="-34"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="beshbarmak" width="800" height="800"/>
+        <image name="star" catalog="system" width="128" height="116"/>
+        <image name="star.fill" catalog="system" width="128" height="116"/>
+        <namedColor name="AccentColor">
+            <color red="0.0" green="0.63921568627450975" blue="0.70588235294117652" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="AppBackground">
+            <color red="1" green="0.96862745098039216" blue="0.92549019607843142" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemOrangeColor">
+            <color red="1" green="0.58431372549019611" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
