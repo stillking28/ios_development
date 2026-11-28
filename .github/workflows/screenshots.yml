@@ -1,0 +1,53 @@
+name: Screenshots
+on: workflow_dispatch
+
+jobs:
+  shots:
+    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { dir: Lab6-FavoritesRoulette,  proj: DastarkhanRoulette }
+          - { dir: Assignment7-AutoLayout,  proj: ProfileCard }
+          - { dir: Lab-MusicPlayer,         proj: DalaPlayer }
+          - { dir: Lab-FavoritesList,       proj: KazakhCuisine }
+          - { dir: Lab-FavoritesNavigator,  proj: CuisineNavigator }
+          - { dir: Lab-Superheroes,         proj: Heroes }
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build for simulator
+        working-directory: ${{ matrix.dir }}
+        run: |
+          xcodebuild build \
+            -project "${{ matrix.proj }}.xcodeproj" \
+            -scheme "${{ matrix.proj }}" \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Screenshots on SE and Pro Max
+        working-directory: ${{ matrix.dir }}
+        run: |
+          APP=$(find build -name "*.app" -path "*iphonesimulator*" | head -1)
+          BID=$(/usr/libexec/PlistBuddy -c "Print CFBundleIdentifier" "$APP/Info.plist")
+          mkdir -p Screenshots
+          xcrun simctl list devices available | grep -E "iPhone SE|iPhone .* Pro Max" || true
+          for pair in "se:iPhone SE (3rd generation)" "promax:iPhone 16 Pro Max"; do
+            NAME="${pair%%:*}"; DEV="${pair#*:}"
+            UDID=$(xcrun simctl list devices available | grep -F "$DEV" | head -1 | grep -oE '[0-9A-F-]{36}')
+            xcrun simctl boot "$UDID"
+            xcrun simctl bootstatus "$UDID" -b
+            xcrun simctl install "$UDID" "$APP"
+            xcrun simctl launch "$UDID" "$BID"
+            sleep 5
+            xcrun simctl io "$UDID" screenshot "Screenshots/$NAME.png"
+            xcrun simctl shutdown "$UDID"
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screenshots-${{ matrix.proj }}
+          path: ${{ matrix.dir }}/Screenshots
